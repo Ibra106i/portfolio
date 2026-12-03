@@ -6,7 +6,7 @@ export type Product = {
   note?: { label: string; href: string };
 };
 
-export const moodshiftUrl = "https://moodshift.app";
+export const moodshiftUrl = "https://moodsway.netlify.app";
 export const livecheckUrl = "https://livechecks.vercel.app/";
 
 // LIVECHECK_RUN_ON_EVERY_SITE: when true, the Livecheck card links down to the

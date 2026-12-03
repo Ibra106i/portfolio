@@ -9,11 +9,11 @@ export default function Hero() {
           Ibrahim
         </h1>
         <p className="mt-6 max-w-xl text-body-lg text-on-surface-variant">
-          I build MoodShift and Livecheck, and run Storefront Sites.
+          I built MoodShift and Livecheck, and run Storefront Sites.
         </p>
         <div className="mt-10 flex flex-col gap-4 sm:flex-row sm:items-center">
           <a
-            href="https://moodshift.app"
+            href="https://moodsway.netlify.app"
             target="_blank"
             rel="noreferrer"
             className="inline-flex items-center justify-center rounded-full bg-primary px-7 py-3.5 text-label-md font-semibold text-on-primary transition-colors hover:bg-primary-container active:brightness-90"
